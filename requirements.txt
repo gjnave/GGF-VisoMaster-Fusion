@@ -81,7 +81,7 @@ tensorrt-cu13==10.16.1.11
 tensorrt-cu13-bindings==10.16.1.11
 tensorrt-cu13-libs==10.16.1.11
 termcolor==3.3.0
-tifffile==2026.5.2
+tifffile==2026.3.3
 torchmetrics==1.9.0
 tqdm==4.67.3
 typing-extensions==4.15.0
