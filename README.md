@@ -2,13 +2,13 @@
 
 # VisoMaster Fusion
 
-Use the original [VisoMaster Fusion editor](https://github.com/VisoMasterFusion/VisoMaster-Fusion) on Windows with Git, Python 3.12 and a current NVIDIA driver supporting CUDA 13. The editor and model files are obtained from their respective upstream projects. Their original terms apply.
+Use the original [VisoMaster Fusion editor](https://github.com/VisoMasterFusion/VisoMaster-Fusion) on Windows with Git, Python 3.11 and a current NVIDIA driver supporting CUDA 13. The editor and model files are obtained from their respective upstream projects. Their original terms apply.
 
 ## Manual setup
 
 From a writable folder containing this source, open Command Prompt and run each command individually.
 
-    py -3.12 -m venv .venv
+    py -3.11 -m venv .venv
     .venv\Scripts\python.exe -m pip install torch==2.11.0 torchvision==0.26.0 torchaudio==2.11.0 --index-url https://download.pytorch.org/whl/cu130
     .venv\Scripts\python.exe -m pip install -r requirements.txt
     .venv\Scripts\python.exe app.py
